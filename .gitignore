@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+.env
+database/*.db
+dataset/*
+!dataset/.gitkeep
+models/*
+!models/.gitkeep
